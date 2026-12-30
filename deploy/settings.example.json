@@ -1,0 +1,17 @@
+{
+  "prefix": "replace-with-unique-prefix",
+  "databaseId": "REPLACE_WITH_D1_UUID",
+  "appId": "REPLACE_WITH_QQ_APP_ID",
+  "openaiProject": "REPLACE_WITH_PROJECT_ID",
+  "openaiOrg": "",
+  "region": "aws:ap-southeast-1",
+  "model": "mixed",
+  "bindUntil": "",
+  "maintenance": true,
+  "budgetEnforcement": "on",
+  "personaLog": false,
+  "workspace": {
+    "fontFile": "",
+    "skills": []
+  }
+}
